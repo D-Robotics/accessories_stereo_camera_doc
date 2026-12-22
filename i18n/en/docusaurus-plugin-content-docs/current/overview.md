@@ -28,8 +28,8 @@ RDK™ stereo camera modules are intended for robotics vision, machine vision in
   <tbody>
     <tr>
       <td>Product image</td>
-      <td><img className="stereo-lineup-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/overview/zh/lineup_gs130w.png" alt="RDK Stereo Camera GS130W" /></td>
-      <td><img className="stereo-lineup-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/overview/zh/lineup_gs130wi.png" alt="RDK Stereo Camera GS130WI" /></td>
+      <td><img className="stereo-lineup-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/overview/zh/lineup_gs130w_v2.png" alt="RDK Stereo Camera GS130W" /></td>
+      <td><img className="stereo-lineup-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/overview/zh/lineup_gs130wi_v2.png" alt="RDK Stereo Camera GS130WI" /></td>
       <td><img className="stereo-lineup-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/overview/zh/lineup_a1.png" alt="RDK Stereo A1" /></td>
       <td><img className="stereo-lineup-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/overview/zh/lineup_a1p.png" alt="RDK Stereo A1P" /></td>
     </tr>

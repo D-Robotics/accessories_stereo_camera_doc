@@ -9,8 +9,7 @@ description: RDK™ Stereo Camera GS130W 的产品特性、适用平台、硬件
 
 RDK™ Stereo Camera GS130W 是一款基于 MIPI 接口的双目深度相机，搭载双颗 SC132GS 全局快门传感器，支持双目同步曝光与外部触发。相机基线 80 mm，单路分辨率 1280×1088，最高输出帧率 120 fps，具备高动态范围（HDR）、高信噪比（40 dB）及 850/940 nm 近红外增强能力，适用于机器人视觉、机器视觉检测和实时运动监测等应用场景。
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_product_overview.png" alt="GS130W 产品示意图" width="70%" />
-
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_product_overview_v2.png" alt="GS130W 产品示意图" width="70%" />
 
 ## 适用平台
 

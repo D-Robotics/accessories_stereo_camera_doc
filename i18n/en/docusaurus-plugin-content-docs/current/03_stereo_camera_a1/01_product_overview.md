@@ -27,7 +27,7 @@ The table below lists compatibility between this product and RDK developer kits:
 
 ## Hardware Interfaces
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_hardware_interfaces.jpg" alt="A1 hardware interfaces" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_hardware_interfaces_v2.jpg" alt="A1 hardware interfaces" width="70%" />
 
 1. **Right MIPI Camera interface:** used for right camera data transmission;
 2. **Left MIPI Camera interface:** used for left camera data transmission;
