@@ -30,7 +30,6 @@ GS130W 模组的两端各有 2 个安装孔，尺寸信息如下图（Unit: mm�
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connector_models.png" alt="GS130W 连接器型号" width="70%" />
 
-
 | 连接器 | 连接器型号 | 连接器厂商 |
 | --- | --- | --- |
 | 1 | AFC24-S22FIA-00 | 钜硕电子 |

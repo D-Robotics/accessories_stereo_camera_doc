@@ -9,7 +9,7 @@ description: Features, supported platforms, hardware interfaces, and key specifi
 
 RDK™ Stereo Camera GS130WI is a MIPI-based stereo depth camera featuring dual SC132GS global shutter image sensors and an ICM-42688-P 6-axis IMU. It supports synchronized dual-camera exposure and external triggering. The camera has a 70 mm baseline, 1088×1280 resolution per channel, up to 120 fps output frame rate, high dynamic range (HDR), high signal-to-noise ratio (40 dB), and 850/940 nm near-infrared enhancement, making it suitable for robotics vision, machine vision inspection, and motion pose sensing applications.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_product_overview.png" alt="GS130WI product overview" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_product_overview_v2.png" alt="GS130WI product overview" width="70%" />
 
 ## Compatible Platforms
 
@@ -27,7 +27,7 @@ The following table lists compatibility between this product and RDK developer k
 
 ## Hardware Interfaces
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_hardware_interfaces.png" alt="GS130WI hardware interfaces" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_hardware_interfaces_v2.png" alt="GS130WI hardware interfaces" width="70%" />
 
 1. Right MIPI Camera interface: for right camera and IMU data transmission;
 2. Left MIPI Camera interface: for left camera data transmission;

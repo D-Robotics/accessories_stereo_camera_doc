@@ -46,7 +46,7 @@ A1P 模组的两端各有 2 个安装孔，尺寸信息如下图（Unit: mm）�
 
 连接器 PIN1 位置如图所示：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_right_mipi_pin1.jpg" alt="右目 MIPI PIN1 位置" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_right_mipi_pin1_v2.jpg" alt="右目 MIPI PIN1 位置" width="50%" />
 
 连接器线序如下表所示：
 
@@ -114,7 +114,7 @@ A1P 模组的两端各有 2 个安装孔，尺寸信息如下图（Unit: mm）�
 
 连接器 PIN1 位置如图所示：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_ext_int_pin1.jpg" alt="外部中断接口 PIN1 位置" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_ext_int_pin1_v2.jpg" alt="外部中断接口 PIN1 位置" width="50%" />
 
 连接器线序如下表所示：
 

@@ -46,7 +46,7 @@ This interface is used for right camera and IMU data transmission.
 
 The connector PIN1 location is shown below:
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_right_mipi_pin1.jpg" alt="Right MIPI PIN1 location" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_right_mipi_pin1_v2.jpg" alt="Right MIPI PIN1 location" width="50%" />
 
 The connector pinout is shown in the table below:
 
@@ -114,7 +114,7 @@ This interface is used for receiving interrupt signals from the IMU.
 
 The connector PIN1 location is shown below:
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_ext_int_pin1.jpg" alt="External interrupt interface PIN1 location" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/04_stereo_camera_a1p/zh/a1p_ext_int_pin1_v2.jpg" alt="External interrupt interface PIN1 location" width="50%" />
 
 The connector pinout is shown in the table below:
 

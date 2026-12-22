@@ -10,7 +10,7 @@ description: GS130WI 模组的结构尺寸、硬件拓扑、连接器型号与�
 
 GS130WI 模组的两端各有一个安装孔，尺寸信息如下图（Unit: mm），详细的 3D 模型文件见 [资料下载](./06_downloads.md)。通过该安装孔，可以使用两颗 M2.5 螺栓将 GS130WI 模组固定到其他结构上。
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_structure_dimensions.png" alt="GS130WI 结构尺寸" width="80%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_structure_dimensions_v2.png" alt="GS130WI 结构尺寸" width="80%" />
 
 :::tip 说明
 
@@ -28,7 +28,7 @@ GS130WI 模组的两端各有一个安装孔，尺寸信息如下图（Unit: mm�
 
 ### 连接器型号
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connector_models.png" alt="GS130WI 连接器型号" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connector_models_v2.png" alt="GS130WI 连接器型号" width="70%" />
 
 | 连接器 | 连接器型号 | 连接器厂商 |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ GS130WI 模组的两端各有一个安装孔，尺寸信息如下图（Unit: mm�
 
 连接器 PIN1 位置如下图所示：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_ext_int_pin1.png" alt="外部中断接口 PIN1 位置" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_ext_int_pin1_v2.png" alt="外部中断接口 PIN1 位置" width="50%" />
 
 连接器线序如下表所示：
 

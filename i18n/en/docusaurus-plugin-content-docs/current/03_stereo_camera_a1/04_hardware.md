@@ -30,7 +30,7 @@ The diagram below shows the hardware topology between the A1 module and the RDK 
 
 ### Connector Models
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_connector_models.jpg" alt="A1 connector models" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_connector_models_v2.jpg" alt="A1 connector models" width="70%" />
 
 | Connector | Model | Manufacturer |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ This interface is used for right camera and IMU data transmission.
 
 The connector PIN1 location is shown below:
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_right_mipi_pin1.jpg" alt="Right MIPI PIN1 location" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_right_mipi_pin1_v2.jpg" alt="Right MIPI PIN1 location" width="50%" />
 
 The connector pinout is shown in the table below:
 

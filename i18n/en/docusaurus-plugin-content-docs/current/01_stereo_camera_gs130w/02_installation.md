@@ -19,9 +19,9 @@ Prepare the following items to install the module:
 
 | Item | Image |
 | --- | --- |
-| GS130W module | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_module.png" alt="GS130W module" /> |
+| GS130W module | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_module_v2.png" alt="GS130W module" /> |
 | Development board (supported board from Compatible Platforms) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_supported_board.png" alt="Development board" /> |
-| FFC/FPC cables x2 (22-pin, 0.5 mm pitch, same-side contacts) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_ffc_cable.png" alt="FFC/FPC cable" /> |
+| FFC/FPC cables x2 (22-pin, 0.5 mm pitch, same-side contacts) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_ffc_cable_v2.png" alt="FFC/FPC cable" /> |
 
 
 
@@ -61,10 +61,9 @@ The FFC/FPC cable insertion direction for the GS130W module is opposite to that 
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_x5-1.png" alt="FFC connected to development board" width="70%" />
 
-
 After installation, the overall connection of the GS130W module, RDK X5, and FFC/FPC cables is shown below.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_x5-2.png" alt="GS130W connected to RDK X5" width="80%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_x5-2_v2.png" alt="GS130W connected to RDK X5" width="80%" />
 
 </TabItem>
 <TabItem value="RDK X5 Module">
@@ -75,11 +74,9 @@ After installation, the overall connection of the GS130W module, RDK X5, and FFC
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_x5_module-1.png" alt="GS130W connected to RDK X5 Module" width="70%" />
 
-
 After installation, the overall connection of the GS130W module, RDK X5 Module, and FFC/FPC cables is shown below.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_x5_module-2.png" alt="GS130W connected to RDK X5 Module" width="80%" />
-
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_x5_module-2_v2.png" alt="GS130W connected to RDK X5 Module" width="80%" />
 
 </TabItem>
 <TabItem value="RDK S100/S100P">
@@ -88,12 +85,11 @@ After installation, the overall connection of the GS130W module, RDK X5 Module, 
 2. Insert the other end of the FFC/FPC cable horizontally into the MIPI Camera connector with the contacts facing toward the PCB, then press the connector latch closed;
 3. Repeat for the second FFC/FPC cable to complete the connection between the FFC/FPC cables and the RDK S100 MIPI Camera interfaces.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_s100-1.png" alt="GS130W connected to RDK S100" width="70%" />
-
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_s100-1_v2.png" alt="GS130W connected to RDK S100" width="70%" />
 
 After installation, the overall connection of the GS130W module, RDK S100, and FFC/FPC cables is shown below.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_s100-2.png" alt="GS130W connected to RDK S100" width="80%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_connection_s100-2_v2.png" alt="GS130W connected to RDK S100" width="80%" />
 
 </TabItem>
 <TabItem value="RDK S600">

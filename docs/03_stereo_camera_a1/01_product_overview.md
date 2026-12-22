@@ -27,7 +27,7 @@ RDK™ Stereo A1 是一款基于 MIPI 接口的双目深度相机，搭载双颗
 
 ## 硬件接口
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_hardware_interfaces.jpg" alt="A1 硬件接口" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_hardware_interfaces_v2.jpg" alt="A1 硬件接口" width="70%" />
 
 1. **右目 MIPI Camera 接口**：用于右目相机数据传输；
 2. **左目 MIPI Camera 接口**：用于左目相机数据传输；

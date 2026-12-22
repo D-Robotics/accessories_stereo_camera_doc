@@ -30,7 +30,7 @@ A1 模组的两端各有 2 个安装孔，尺寸信息如下图（Unit: mm），
 
 ### 连接器型号
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_connector_models.jpg" alt="A1 连接器型号" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_connector_models_v2.jpg" alt="A1 连接器型号" width="70%" />
 
 | 连接器 | 连接器型号 | 连接器厂商 |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ A1 模组的两端各有 2 个安装孔，尺寸信息如下图（Unit: mm），
 
 连接器 PIN1 位置如图所示：
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_right_mipi_pin1.jpg" alt="右目 MIPI PIN1 位置" width="50%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_right_mipi_pin1_v2.jpg" alt="右目 MIPI PIN1 位置" width="50%" />
 
 连接器线序如下表所示：
 

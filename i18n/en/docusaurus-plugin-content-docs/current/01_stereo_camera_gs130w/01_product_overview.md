@@ -9,7 +9,7 @@ description: Features, supported platforms, hardware interfaces, and key specifi
 
 The RDK™ Stereo Camera GS130W is a MIPI-based stereo depth camera equipped with dual SC132GS global shutter sensors. It supports synchronized stereo exposure and external triggering. The camera has an 80 mm baseline, single-channel resolution of 1280×1088, and a maximum output frame rate of 120 fps. With high dynamic range (HDR), high signal-to-noise ratio (40 dB), and 850/940 nm near-infrared enhancement, it is suited for robotics vision, machine vision inspection, and real-time motion monitoring applications.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_product_overview.png" alt="GS130W product overview" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/01_stereo_camera_gs130w/zh/gs130w_product_overview_v2.png" alt="GS130W product overview" width="70%" />
 
 ## Compatible Platforms
 

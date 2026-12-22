@@ -19,8 +19,8 @@ The following items are required to install the module:
 | --- | --- |
 | A1P module | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/03_stereo_camera_a1/zh/a1_module.png" alt="A1P module" /> |
 | Development board (supported board from compatible platforms list) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_supported_board.png" alt="Development board" /> |
-| FFC/FPC cables x2 (22-pin, 0.5 mm pitch, same-side contacts) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_ffc_cable.png" alt="FFC/FPC cable" /> |
-| 3-pin cable (1.25 mm slim connector - Dupont wires) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_3pin_cable.png" alt="3-pin cable" /> |
+| FFC/FPC cables x2 (22-pin, 0.5 mm pitch, same-side contacts) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_ffc_cable_v2.png" alt="FFC/FPC cable" /> |
+| 3-pin cable (1.25 mm slim connector - Dupont wires) | <img className="table-item-image" src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_3pin_cable_v2.png" alt="3-pin cable" /> |
 
 ## Installation and Connection
 
@@ -70,7 +70,7 @@ After installation, the overall connection of the A1P module, RDK X5, and FFC/FP
 
 After installation, the overall connection of the A1P module, RDK X5 Module, and FFC/FPC cables is shown below.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connection_x5_module-2.png" alt="A1P connected to RDK X5 Module" width="80%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connection_x5_module-2_v2.png" alt="A1P connected to RDK X5 Module" width="80%" />
 
 </TabItem>
 <TabItem value="RDK S100/S100P">
@@ -79,11 +79,11 @@ After installation, the overall connection of the A1P module, RDK X5 Module, and
 2. Insert the other end of the FFC/FPC cable horizontally into the MIPI Camera connector with the contact side facing the PCB, then press the connector latch closed.
 3. Repeat for the second FFC/FPC cable to complete the connection between the FFC/FPC cables and the RDK S100 MIPI Camera interfaces.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connection_s100-1.png" alt="A1P connected to RDK S100" width="70%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connection_s100-1_v2.png" alt="A1P connected to RDK S100" width="70%" />
 
 After installation, the overall connection of the A1P module, RDK S100, and FFC/FPC cables is shown below.
 
-<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connection_s100-2.png" alt="A1P connected to RDK S100" width="80%" />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_connection_s100-2_v2.png" alt="A1P connected to RDK S100" width="80%" />
 
 </TabItem>
 <TabItem value="RDK S600">
