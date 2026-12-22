@@ -120,6 +120,6 @@ The connector pinout is shown in the table below:
 
 | PIN | Name | Description |
 | --- | --- | --- |
-| 1 | INT1 | Connected to the IMU INT1 pin to route this pin function externally |
+| 1 | NC | |
 | 2 | INT2 | Connected to the IMU INT2 pin to route this pin function externally |
 | 3 | GND | |
